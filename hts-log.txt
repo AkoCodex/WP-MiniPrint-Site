@@ -1,0 +1,25 @@
+HTTrack3.49-2 launched on Wed, 28 Jan 2026 20:19:29 at http://localhost/meusite
+(httrack http://localhost/meusite -O ./site-estatico )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+20:20:35	Warning: 	File not parsed, looks like binary: localhost/meusite/wp-content/themes/twentytwentyfive/assets/fonts/manrope/Manrope-VariableFont_wght.woff2
+20:20:35	Warning: 	File not parsed, looks like binary: localhost/meusite/wp-content/themes/twentytwentyfive/assets/fonts/fira-code/FiraCode-VariableFont_wght.woff2
+20:20:35	Warning: 	File not parsed, looks like binary: localhost/meusite/wp-content/uploads/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZ1rib2Bg-4.woff2
+20:20:35	Warning: 	File not parsed, looks like binary: localhost/meusite/wp-content/uploads/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZ1rib2Bg-4.woff2
+20:20:35	Warning: 	File not parsed, looks like binary: localhost/meusite/wp-content/uploads/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZ1rib2Bg-4.woff2
+20:20:35	Warning: 	File not parsed, looks like binary: localhost/meusite/wp-content/uploads/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZ1rib2Bg-4.woff2
+20:24:24	Warning: 	Moved Permanently for localhost/meusite/?p=9
+20:24:24	Warning: 	File has moved from localhost/meusite/?p=9 to http://localhost/meusite/miniaturas/
+20:28:09	Warning: 	Moved Permanently for localhost/meusite/?p=11
+20:28:09	Warning: 	File has moved from localhost/meusite/?p=11 to http://localhost/meusite/personalizacao/
+20:28:09	Warning: 	Moved Permanently for localhost/meusite/?p=15
+20:28:09	Warning: 	File has moved from localhost/meusite/?p=15 to http://localhost/meusite/contato/
+20:28:09	Warning: 	Moved Permanently for localhost/meusite/?p=13
+20:28:09	Warning: 	File has moved from localhost/meusite/?p=13 to http://localhost/meusite/sobre/
+
+HTTrack Website Copier/3.49-2 mirror complete in 8 minutes 40 seconds : 45 links scanned, 40 files written (9588856 bytes overall) [9612053 bytes received at 18484 bytes/sec], 2.4 requests per connection
+(No errors, 14 warnings, 0 messages)
