@@ -16,11 +16,11 @@ This project was created to practice:
 
 ## Used technologies
 
--WordPress
--HTML
--CSS
--JS
--HTTrack
+- WordPress
+- HTML
+- CSS
+- JS
+- HTTrack
 
 ## How to run locally
 
